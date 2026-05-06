@@ -1,0 +1,22 @@
+.DS_Store
+# Xcode
+build/
+xcuserdata/
+*.xcworkspace
+
+# Swift Package Manager
+.build/
+/.swiftpm/
+Package.resolved
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# macOS
+/DerivedData/
+
+# Temporary
+*.swp
